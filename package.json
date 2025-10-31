@@ -1,0 +1,39 @@
+{
+   "version": "0.1.0",
+   "name": "@1sh/ws",
+   "description": "A light Wrapper over the WebSocket class that handles JSON.stringify and JSON.parse calls",
+   "author": {
+      "name": "Van-sh",
+      "url": "https://github.com/Van-sh"
+   },
+   "keywords": [
+      "WebSocket"
+   ],
+   "repository": {
+      "type": "git",
+      "url": "https://github.com/Van-sh/ws"
+   },
+   "files": [
+      "dist",
+      "ORIGINAL_LICENSE"
+   ],
+   "types": "dist/index.d.ts",
+   "main": "dist/index.js",
+   "module": "dist/index.mjs",
+   "private": false,
+   "scripts": {
+      "build": "rimraf dist && tsup",
+      "release": "bun run build && bun publish",
+      "format": "prettier --write ."
+   },
+   "devDependencies": {
+      "@types/bun": "latest",
+      "prettier": "^3.6.2",
+      "rimraf": "^6.0.1",
+      "tsup": "^8.5.0",
+      "typescript": "^5"
+   },
+   "publishConfig": {
+      "access": "public"
+   }
+}
