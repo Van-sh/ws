@@ -67,7 +67,6 @@ export class WS<Schema extends InputSchema = {}> {
          type,
          (event) => {
             if (type === "message") {
-               console.log(event);
                const data = parseMessageEvent(event as MessageEvent);
 
                listener({

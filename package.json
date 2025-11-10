@@ -1,5 +1,5 @@
 {
-   "version": "0.1.0",
+   "version": "0.1.1",
    "name": "@1sh/ws",
    "description": "A light Wrapper over the WebSocket class that handles JSON.stringify and JSON.parse calls",
    "author": {
